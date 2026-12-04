@@ -79,7 +79,7 @@ while [ : ]; do
         shift 2
         ;;
     -c | --cutLength)
-        cutLen="$2"
+        cutLen=$2
         shift 2
         ;;
     -e | --environment)
